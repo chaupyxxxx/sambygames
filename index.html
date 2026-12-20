@@ -2,33 +2,37 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moshblaster · Batallas de blasters de juguete</title>
-<meta name="description" content="Moshblaster es un juego de acción gratis para Android: 27 blasters de juguete, Blaster Royale, duelos 3 contra 3, Robapatos, Patata Caliente, Piñata y 20 jefes. Apúntate a la beta cerrada.">
-<meta property="og:title" content="Moshblaster · Beta cerrada">
-<meta property="og:description" content="27 blasters de juguete, Blaster Royale, duelos 3 contra 3 y 20 jefes. Gratis para Android. Apúntate a la beta.">
-<meta property="og:image" content="https://moshblaster.com/vid/trailer.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moshblaster · El royale de los blasters de juguete</title>
+<meta name="description" content="Cae en la isla, recluta tu escuadrón, fusiónalo y sé el último en pie. Moshblaster es un juego de acción gratis para Android. Apúntate a la beta cerrada.">
+<meta property="og:title" content="Moshblaster · Beta cerrada para Android">
+<meta property="og:description" content="Cae en la isla, recluta tu escuadrón, fusiónalo y sé el último en pie. Gratis.">
+<meta property="og:image" content="https://moshblaster.com/img/og.jpg">
 <meta property="og:url" content="https://moshblaster.com/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#170b3b">
+<link rel="canonical" href="https://moshblaster.com/">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/portada.webp" media="(min-width: 761px)">
+<link rel="preload" as="image" href="img/portada-m.webp" media="(max-width: 760px)">
 <link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body class="inicio">
-
-<div class="carga" aria-hidden="true"><div class="carga-dentro"><img src="img/icono.png" alt=""><div class="carga-barra"><i></i></div><p>CARGANDO</p></div></div>
+<a class="saltar" href="#partida">Saltar al contenido</a>
 
 <header class="barra">
   <div class="ancho">
-    <a class="marca" href="#top" aria-label="Moshblaster, inicio"><img src="img/favicon.png" alt=""><span><b>MOSH</b>BLASTER</span></a>
+    <a class="marca" href="#top" aria-label="Moshblaster, inicio"><img src="img/logo.webp" alt="Moshblaster" width="1000" height="512"></a>
     <nav aria-label="Secciones">
-      <a href="#blasters">Blasters</a>
-      <a href="#modos">Modos</a>
+      <a href="#partida">La partida</a>
+      <a href="#claves">Cómo se gana</a>
       <a href="#amigos">Con amigos</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
@@ -40,215 +44,135 @@
 
 <!-- ============================ PORTADA ============================ -->
 <section class="portada" aria-label="Portada">
-  <video class="fondo-video" src="vid/portada.mp4" poster="vid/portada.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
-  <div class="velo" aria-hidden="true"></div>
-  <div class="rayos" aria-hidden="true"></div>
-  <div class="chispas" aria-hidden="true"></div>
-
-  <div class="ancho portada-dentro">
-    <div class="portada-texto">
-      <span class="sello-beta"><i></i> Beta cerrada · Android · Gratis</span>
-      <h1 class="logo" aria-label="Moshblaster">
-        <span class="mosh" data-texto="MOSH">MOSH</span>
-        <span class="blaster" data-texto="BLASTER">BLASTER</span>
-      </h1>
-      <p class="lema">Elige tu blaster de juguete, cae en la isla y que gane el último en pie. Partidas de 3 minutos, caos del bueno.</p>
-      <div class="botones">
-        <a class="boton grande" href="#beta">Quiero jugar</a>
-        <button class="boton cristal grande" type="button" data-trailer><span class="play" aria-hidden="true"></span>Ver tráiler</button>
-      </div>
+  <picture class="portada-arte">
+    <source srcset="img/portada-m.webp" media="(max-width: 760px)">
+    <img src="img/portada.webp" alt="Una planta gigante atrapa a dos blasters mientras BIP y MAYA salen corriendo" width="1672" height="941" fetchpriority="high">
+  </picture>
+  <div class="hojas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="portada-velo" aria-hidden="true"></div>
+  <div class="ancho portada-texto">
+    <h1><img src="img/logo.webp" alt="Moshblaster" width="1000" height="512"></h1>
+    <p class="lema">Cae en la isla, recluta tu escuadrón y sé el último en pie.</p>
+    <div class="botones">
+      <a class="boton grande" href="#beta">Quiero jugar</a>
+      <button class="boton blanco grande" type="button" data-trailer><span class="play" aria-hidden="true"></span>Ver tráiler</button>
     </div>
-    <div class="portada-heroe" aria-hidden="true">
-      <div class="aro"></div>
-      <img class="heroe uno" src="img/b/vekta.webp" alt="">
-      <img class="heroe dos" src="img/b/kira.webp" alt="">
-      <img class="heroe tres" src="img/b/nubo.webp" alt="">
-    </div>
+    <p class="sello"><i aria-hidden="true"></i>Beta cerrada · Android · Gratis</p>
   </div>
-  <a class="baja" href="#blasters" aria-label="Bajar"><span></span></a>
 </section>
 
-<!-- ============================ CINTA ============================ -->
-<div class="cinta" aria-hidden="true">
-  <div class="cinta-pista">
-    <span>Blaster Royale</span><b>✦</b><span>Duelos 3v3</span><b>✦</b><span>Robapatos</span><b>✦</b><span>Patata Caliente</span><b>✦</b><span>Piñata</span><b>✦</b><span>20 jefes</span><b>✦</b><span>Liga Blaster</span><b>✦</b><span>Infierno</span><b>✦</b>
-    <span>Blaster Royale</span><b>✦</b><span>Duelos 3v3</span><b>✦</b><span>Robapatos</span><b>✦</b><span>Patata Caliente</span><b>✦</b><span>Piñata</span><b>✦</b><span>20 jefes</span><b>✦</b><span>Liga Blaster</span><b>✦</b><span>Infierno</span><b>✦</b>
-  </div>
-</div>
-
-<!-- ============================ BLASTERS ============================ -->
-<section id="blasters" class="blasters">
+<!-- ============================ LA PARTIDA ============================ -->
+<section id="partida" class="partida">
+  <svg class="corte" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path class="relleno" d="M0 90V52L1440 6V90z"/><path class="linea" d="M0 52L1440 6"/></svg>
   <div class="ancho">
-    <header class="titulo-seccion entra">
-      <span class="antetitulo">27 blasters</span>
-      <h2>Cada uno juega <em>distinto</em></h2>
-      <p>Un robot con pastillas eléctricas, una DJ que lanza discos, un vampiro que bebe orbes, una nube que dispara tormentas. Ninguno repite ataque.</p>
+    <header class="titular entra">
+      <span class="etiqueta">Blaster Royale</span>
+      <h2>Veinte escuadrones.<br><em>Uno sale de la isla.</em></h2>
     </header>
 
-    <div class="escaparate entra">
-      <div class="escena" data-calidad="ULTRA">
-        <div class="escena-rayos" aria-hidden="true"></div>
-        <div class="escena-suelo" aria-hidden="true"></div>
-        <img class="escena-img" src="img/b/vekta.webp" alt="BIP" width="900" height="1100">
-        <div class="ficha">
-          <span class="ficha-calidad">INICIAL</span>
-          <h3 class="ficha-nombre">BIP</h3>
-          <p class="ficha-tipo">DESTRUCTOR</p>
-          <p class="ficha-frase">Dispara pastillas eléctricas y se sobrecarga.</p>
+    <div class="escenario">
+      <div class="movil" id="movil">
+        <span class="movil-boton a" aria-hidden="true"></span><span class="movil-boton b" aria-hidden="true"></span>
+        <div class="movil-pantalla">
+          <video id="juego" poster="vid/partida.jpg" muted loop playsinline preload="none" width="1600" height="720" data-src="vid/partida.mp4" aria-label="Una partida de Blaster Royale"></video>
+          <span class="movil-camara" aria-hidden="true"></span>
+          <span class="movil-brillo" aria-hidden="true"></span>
+          <button class="movil-play" type="button" aria-label="Reproducir la partida"><span class="play" aria-hidden="true"></span></button>
         </div>
       </div>
-      <div class="roster" role="list" aria-label="Elige un blaster"></div>
+      <button class="ver-grande" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Ver a pantalla completa</button>
     </div>
+
+    <!-- data-en: segundo del video en el que empieza cada momento -->
+    <ol class="momentos" aria-label="Momentos de la partida">
+      <li><button type="button" data-en="0"><b>Caes</b><span>Aterrizas en la isla con los otros diecinueve.</span><i></i></button></li>
+      <li><button type="button" data-en="3.4"><b>Reclutas</b><span>Cajas y rivales te dan más blasters.</span><i></i></button></li>
+      <li><button type="button" data-en="9.3"><b>Peleas</b><span>Todo tu escuadrón ataca contigo.</span><i></i></button></li>
+      <li><button type="button" data-en="16.9"><b>Ganas</b><span>Duelo final, definitiva y a celebrarlo.</span><i></i></button></li>
+    </ol>
   </div>
 </section>
 
-<!-- ============================ MODOS ============================ -->
-<section id="modos" class="modos">
-  <div class="filo arriba" aria-hidden="true"></div>
+<!-- ============================ CÓMO SE GANA ============================ -->
+<section id="claves" class="claves">
+  <svg class="corte" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path class="relleno" d="M0 90V8L1440 56V90z"/><path class="linea" d="M0 8L1440 56"/></svg>
   <div class="ancho">
-    <header class="cartel-seccion entra">
-      <span class="cinta-titulo">Modos de juego</span>
-      <h2 class="rotulo-seccion"><span>Elige</span> <span>tu</span> <span>caos</span></h2>
+    <header class="titular entra">
+      <h2>Se aprende en una partida.<br><em>Se gana con cabeza.</em></h2>
     </header>
-
-    <article class="carta-modo grande entra" style="--c1:#ffe14d;--c2:#ff9d00">
-      <div class="cm-cielo" aria-hidden="true"></div>
-      <div class="cm-tele"><video data-src="vid/royale.mp4" muted loop playsinline preload="none"></video><span class="cm-vivo">EN DIRECTO</span></div>
-      <div class="cm-info">
-        <span class="cm-tag">Solo · Dúos · Tríos</span>
-        <h3 class="cm-nombre">Blaster Royale</h3>
-        <p class="cm-texto">Veinte equipos caen en una isla enorme. Rompe cajas fuertes, recluta blasters, fusiónalos hasta hacerlos gigantes y sé el último en pie mientras la zona se cierra.</p>
-      </div>
-      <img class="cm-blaster" src="img/b/vekta.webp" alt="" aria-hidden="true">
-    </article>
-
-    <div class="modos-rejilla">
-      <article class="carta-modo entra" style="--c1:#ff7a8a;--c2:#e8264a">
-        <div class="cm-cielo" aria-hidden="true"></div>
-        <span class="cm-tag">3 vs 3</span>
-        <div class="cm-tele"><video data-src="vid/duelos.mp4" muted loop playsinline preload="none"></video></div>
-        <h3 class="cm-nombre">Duelos</h3>
-        <p class="cm-texto">Torneo de dieciséis equipos. Llega a la final.</p>
-        <img class="cm-blaster" src="img/b/zeph.webp" alt="" aria-hidden="true">
+    <div class="mosaico">
+      <article class="pieza ancha entra" style="--c1:#ffd84a;--c2:#ff9d0a">
+        <div class="pieza-foto"><img src="img/juego/escuadron.webp" alt="Un escuadrón de cuatro blasters en la isla" loading="lazy" width="1000" height="560"></div>
+        <div class="pieza-texto"><h3>Monta tu escuadrón</h3><p>Recluta blasters por el camino. ¿Te sale uno repetido? Fusiónalo: se hace más grande, más fuerte y aprende un truco nuevo.</p></div>
       </article>
-      <article class="carta-modo entra" style="--c1:#7fe0ff;--c2:#1f86e8">
-        <div class="cm-cielo" aria-hidden="true"></div>
-        <span class="cm-tag">3 vs 3</span>
-        <div class="cm-tele"><video data-src="vid/patos.mp4" muted loop playsinline preload="none"></video></div>
-        <h3 class="cm-nombre">Robapatos</h3>
-        <p class="cm-texto">Roba sus patos de goma y llévalos a tu bañera.</p>
-        <img class="cm-blaster" src="img/b/kiwi.webp" alt="" aria-hidden="true">
+      <article class="pieza blanca entra" style="--c1:#ff86dc;--c2:#c9168c">
+        <div class="pieza-foto"><img src="img/juego/caja.webp" alt="Una caja fuerte en la isla" loading="lazy" width="1000" height="560"></div>
+        <div class="pieza-texto"><h3>Rompe las cajas</h3><p>Dentro hay reclutas y gemas que hacen más fuerte a todo tu equipo.</p></div>
       </article>
-      <article class="carta-modo entra" style="--c1:#ffbf5a;--c2:#f06a12">
-        <div class="cm-cielo" aria-hidden="true"></div>
-        <span class="cm-tag">3 vs 3</span>
-        <div class="cm-tele"><video data-src="vid/patata.mp4" muted loop playsinline preload="none"></video></div>
-        <h3 class="cm-nombre">Patata Caliente</h3>
-        <p class="cm-texto">Hazla tuya a golpes y mándala antes de que estalle.</p>
-        <img class="cm-blaster" src="img/b/chuf.webp" alt="" aria-hidden="true">
+      <article class="pieza entra" style="--c1:#8ce896;--c2:#2bb564">
+        <div class="pieza-foto"><img src="img/juego/arbusto.webp" alt="Un escuadrón escondido en un arbusto" loading="lazy" width="1000" height="560"></div>
+        <div class="pieza-texto"><h3>Tiende emboscadas</h3><p>En los arbustos no te ven. Espera y sal cuando les quede poca vida.</p></div>
       </article>
-      <article class="carta-modo entra" style="--c1:#ff9ce4;--c2:#d6249f">
-        <div class="cm-cielo" aria-hidden="true"></div>
-        <span class="cm-tag">3 vs 3</span>
-        <div class="cm-tele"><video data-src="vid/pinata.mp4" muted loop playsinline preload="none"></video></div>
-        <h3 class="cm-nombre">Piñata</h3>
-        <p class="cm-texto">Revienta la piñata y llena tu cesta de caramelos.</p>
-        <img class="cm-blaster" src="img/b/kira.webp" alt="" aria-hidden="true">
-      </article>
-      <article class="carta-modo entra" style="--c1:#b8f0ff;--c2:#3a8fd8">
-        <div class="cm-cielo" aria-hidden="true"></div>
-        <span class="cm-tag">Jefes</span>
-        <div class="cm-tele"><video data-src="vid/jefes.mp4" muted loop playsinline preload="none"></video></div>
-        <h3 class="cm-nombre">20 jefes</h3>
-        <p class="cm-texto">Cinco mundos, jefes con fases y su versión ULTRA.</p>
-        <img class="cm-blaster" src="img/b/borea.webp" alt="" aria-hidden="true">
-      </article>
-      <article class="carta-modo entra" style="--c1:#c9a2ff;--c2:#6a2fe0">
-        <div class="cm-cielo" aria-hidden="true"></div>
-        <span class="cm-tag">Y más</span>
-        <div class="cm-tele"><video data-src="vid/cajas.mp4" muted loop playsinline preload="none"></video></div>
-        <h3 class="cm-nombre">Y mucho más</h3>
-        <p class="cm-texto">Liga Blaster, el Infierno sin fin, tu patio y una expedición entera.</p>
-        <img class="cm-blaster" src="img/b/wuki.webp" alt="" aria-hidden="true">
+      <article class="pieza ancha blanca entra" style="--c1:#a888ff;--c2:#5b2bd6">
+        <div class="pieza-foto"><img src="img/juego/zona.webp" alt="La tormenta cerrándose sobre la isla" loading="lazy" width="1000" height="560"></div>
+        <div class="pieza-texto"><h3>No te quedes fuera</h3><p>La tormenta se cierra por pasos. Usa trampolines y portales para llegar antes que nadie.</p></div>
       </article>
     </div>
-  </div>
-</section>
-
-<!-- ============================ CIFRAS ============================ -->
-<section class="cifras" aria-label="El juego en cifras">
-  <div class="filo arriba" aria-hidden="true"></div>
-  <div class="ancho cifras-fila">
-    <div class="estallido entra" style="--c:#ffd23f;--g:-6deg"><b data-cuenta="27">27</b><span>blasters</span></div>
-    <div class="estallido entra" style="--c:#38e1ff;--g:5deg"><b data-cuenta="9">9</b><span>modos</span></div>
-    <div class="estallido entra" style="--c:#ff7ad9;--g:-3deg"><b data-cuenta="20">20</b><span>jefes</span></div>
-    <div class="estallido entra" style="--c:#7dff9b;--g:6deg"><b>3'</b><span>por partida</span></div>
-    <div class="estallido entra" style="--c:#ff9a3d;--g:-5deg"><b>0€</b><span>para jugar</span></div>
   </div>
 </section>
 
 <!-- ============================ AMIGOS ============================ -->
 <section id="amigos" class="amigos">
-  <div class="amigos-rayos" aria-hidden="true"></div>
+  <svg class="corte" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path class="relleno" d="M0 90V52L1440 6V90z"/><path class="linea" d="M0 52L1440 6"/></svg>
   <div class="ancho amigos-dentro">
-    <div class="podio entra" aria-hidden="true">
-      <div class="puesto p2"><img src="img/b/gota.webp" alt=""><div class="peana"><b>2</b></div></div>
-      <div class="puesto p1"><span class="corona">👑</span><img src="img/b/chuf.webp" alt=""><div class="peana"><b>1</b></div></div>
-      <div class="puesto p3"><img src="img/b/wuki.webp" alt=""><div class="peana"><b>3</b></div></div>
+    <div class="sala entra" aria-hidden="true">
+      <div class="sala-alto"><b>Sala de tríos</b><span><i></i>3 de 3</span></div>
+      <div class="sala-caras">
+        <figure style="--c:#ff5fb9"><img src="img/caras/kira.webp" alt="" loading="lazy" width="256" height="256"><figcaption>Lucía</figcaption></figure>
+        <figure class="yo" style="--c:#38c6ff"><img src="img/caras/vekta.webp" alt="" loading="lazy" width="256" height="256"><figcaption>Tú</figcaption></figure>
+        <figure style="--c:#35c878"><img src="img/caras/zeph.webp" alt="" loading="lazy" width="256" height="256"><figcaption>Hugo</figcaption></figure>
+      </div>
+      <p class="globo uno">¿Otra partida?</p>
+      <p class="globo dos">¡Venga!</p>
+      <span class="sala-jugar">Jugar</span>
     </div>
     <div class="amigos-texto">
-      <header class="cartel-seccion izq entra">
-        <span class="cinta-titulo azul">Online</span>
-        <h2 class="rotulo-seccion oscuro"><span>Mejor</span> <span>con</span> <span>amigos</span></h2>
+      <header class="titular izq entra">
+        <span class="etiqueta">Online</span>
+        <h2>Mejor con<br><em>tus amigos</em></h2>
+        <p>Crea una sala, invítalos y jugad juntos en dúo o en trío, cada uno con su móvil.</p>
       </header>
-      <div class="losas">
-        <div class="losa entra" style="--c:#3b7bff">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="7"/><circle cx="33" cy="18" r="6"/><path d="M4 40c0-8 6-13 13-13s13 5 13 13z"/><path d="M27 40c1-6 4-10 7-10 5 0 10 4 10 10z"/></svg>
-          <b>Dúos y tríos</b><p>Crea una sala, invita a tus amigos y caed juntos.</p>
-        </div>
-        <div class="losa entra" style="--c:#ff9a00">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h20v8c0 9-4 15-10 15S14 23 14 14z"/><path d="M14 9H6c0 7 3 11 9 12M34 9h8c0 7-3 11-9 12" fill="none" stroke-width="4" stroke="currentColor"/><path d="M20 29h8v6h5v6H15v-6h5z"/></svg>
-          <b>Ranking mundial</b><p>Top 100 por elo y por liga, y tu vitrina con trofeos.</p>
-        </div>
-        <div class="losa entra" style="--c:#e0168f">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M39 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg>
-          <b>Colecciónalo todo</b><p>Aspectos, mascotas, emotes y un álbum de cromos.</p>
-        </div>
-        <div class="losa entra" style="--c:#16b46b">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l17 6v12c0 11-7 19-17 22C14 41 7 33 7 22V10z"/><path d="M16 24l6 6 11-12" fill="none" stroke="#0b0820" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <b>Cuenta a salvo</b><p>Vincula tu correo y no pierdes nada al cambiar de móvil.</p>
-        </div>
-      </div>
+      <ul class="ventajas">
+        <li class="entra"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h20v8c0 9-4 15-10 15S14 23 14 14z"/><path d="M14 9H6c0 7 3 11 9 12M34 9h8c0 7-3 11-9 12" fill="none" stroke-width="4" stroke="currentColor"/><path d="M20 29h8v6h5v6H15v-6h5z"/></svg><div><b>Ranking mundial</b><span>Los cien mejores del juego. Hazte hueco.</span></div></li>
+        <li class="entra"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M39 30l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg><div><b>Mucho por conseguir</b><span>Blasters, aspectos, mascotas y emotes.</span></div></li>
+        <li class="entra"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l17 6v12c0 11-7 19-17 22C14 41 7 33 7 22V10z"/><path d="M16 24l6 6 11-12" fill="none" stroke="#0b0820" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Tu cuenta, a salvo</b><span>Vincula tu correo y cambia de móvil sin perder nada.</span></div></li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- ============================ BETA ============================ -->
 <section id="beta" class="beta">
-  <div class="beta-rayos" aria-hidden="true"></div>
+  <svg class="corte" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path class="relleno" d="M0 90V8L1440 56V90z"/><path class="linea" d="M0 8L1440 56"/></svg>
   <div class="ancho">
-    <div class="ticket-sitio entra">
-    <img class="ticket-bip" src="img/b/vekta.webp" alt="" aria-hidden="true">
-    <div class="ticket">
-      <div class="ticket-lado" aria-hidden="true"><span>PASE BETA</span><i>Nº 0001</i></div>
-      <div class="ticket-cuerpo">
-        <span class="cinta-titulo rosa">Beta cerrada · Google Play</span>
-        <h2 class="rotulo-seccion"><span>Entra</span> <span>antes</span> <span>que</span> <span>nadie</span></h2>
-        <p class="beta-texto">Deja el correo de tu cuenta de Google. Te llega el enlace al momento y en unos días tendrás acceso, aunque a veces tarda un poco más.</p>
+    <div class="pase entra">
+      <div class="pase-arte" aria-hidden="true"><img src="img/caras/hiedra.webp" alt="" loading="lazy" width="256" height="256"><span>Pase beta</span></div>
+      <div class="pase-cuerpo">
+        <h2>Entra antes que nadie</h2>
+        <p>Deja el correo de tu cuenta de Google. Te mandamos el enlace al momento y en unos días tendrás acceso.</p>
         <form class="lista" id="lista" novalidate>
           <div class="campos">
-            <label class="oculto" for="lista-correo">Tu correo de Google</label>
-            <input id="lista-correo" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="200" placeholder="tucorreo@gmail.com">
-            <label class="oculto" for="lista-nombre">Tu nombre (opcional)</label>
-            <input id="lista-nombre" name="name" type="text" autocomplete="nickname" maxlength="24" placeholder="Tu nombre (opcional)">
+            <label for="lista-correo">Tu correo de Google Play
+              <input id="lista-correo" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="200" placeholder="tucorreo@gmail.com"></label>
+            <label for="lista-nombre">Tu nombre (opcional)
+              <input id="lista-nombre" name="name" type="text" autocomplete="nickname" maxlength="24"></label>
             <input class="trampa" name="web" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <button class="boton grande" type="submit">Quiero jugar</button>
+            <button class="boton grande rosa" type="submit">Quiero jugar</button>
           </div>
           <p class="aviso" role="status" aria-live="polite"></p>
-          <p class="nota">Usa el correo con el que entras en Google Play en el móvil: solo ese podrá descargarlo. Solo lo usamos para darte acceso (<a href="privacidad.html">privacidad</a>).</p>
+          <p class="nota">Tiene que ser el correo con el que entras en Google Play en tu móvil: solo ese podrá descargarlo. Lo usamos únicamente para darte acceso (<a href="privacidad.html">privacidad</a>).</p>
         </form>
       </div>
-    </div>
     </div>
   </div>
 </section>
@@ -256,16 +180,14 @@
 <!-- ============================ PREGUNTAS ============================ -->
 <section id="preguntas" class="preguntas">
   <div class="ancho preguntas-dentro">
-    <div class="pregunton entra" aria-hidden="true">
-      <div class="bocadillo">¿Dudas?</div>
-      <img src="img/b/gota.webp" alt="">
-    </div>
+    <header class="titular izq entra"><h2>¿Alguna<br><em>duda?</em></h2><p>Si no está aquí, escríbenos a <a href="mailto:sambygames@gmail.com">sambygames@gmail.com</a>.</p></header>
     <div class="dudas">
-      <details class="entra"><summary>¿Es gratis?</summary><p>Sí, entero. Ahora mismo no tiene compras con dinero real ni anuncios.</p></details>
-      <details class="entra"><summary>¿En qué móviles funciona?</summary><p>En Android, desde Google Play. Va fluido también en móviles sencillos y tiene ajustes de gráficos.</p></details>
-      <details class="entra"><summary>Me he apuntado, ¿cuándo juego?</summary><p>Te damos de alta a mano en unos días, y Google Play tarda de 1 a 4 días más en enseñarte la beta. Si el enlace dice «no disponible», prueba al día siguiente.</p></details>
-      <details class="entra"><summary>¿Necesito internet?</summary><p>Para jugar solo, no. Para los modos online, el ranking, los amigos y la copia de tu cuenta, sí.</p></details>
-      <details class="entra"><summary>Tengo una idea o he visto un fallo</summary><p>Escríbenos a <a href="mailto:sambygames@gmail.com">sambygames@gmail.com</a> y dinos qué blaster llevabas, en qué modo y qué móvil usas.</p></details>
+      <details open><summary>¿Es gratis?</summary><p>Sí, entero. Ahora mismo no tiene compras con dinero real ni anuncios.</p></details>
+      <details><summary>¿En qué móviles funciona?</summary><p>En Android, desde Google Play. Para iPhone todavía no.</p></details>
+      <details><summary>Me he apuntado, ¿cuándo juego?</summary><p>Te damos de alta a mano en unos días, y Google Play tarda de 1 a 4 días más en enseñarte la beta. Si el enlace dice «no disponible», prueba al día siguiente.</p></details>
+      <details><summary>¿Necesito internet?</summary><p>Para jugar solo, no. Para jugar con amigos, el ranking y la copia de tu cuenta, sí.</p></details>
+      <details><summary>¿Hay más modos?</summary><p>Sí: partidas rápidas de tres contra tres, jefes, una liga y más. El Blaster Royale es el principal y el primero que vas a jugar.</p></details>
+      <details><summary>He visto un fallo, ¿dónde lo cuento?</summary><p>Escríbenos y dinos qué blaster llevabas, en qué modo y qué móvil usas. Así lo encontramos mucho antes.</p></details>
     </div>
   </div>
 </section>
@@ -273,19 +195,16 @@
 </main>
 
 <footer class="pie">
-  <div class="pie-cabezas" aria-hidden="true"></div>
   <div class="ancho pie-dentro">
     <div class="col marca-pie">
-      <a class="marca grande" href="#top"><img src="img/favicon.png" alt=""><span><b>MOSH</b>BLASTER</span></a>
+      <a class="marca" href="#top"><img src="img/logo.webp" alt="Moshblaster" width="1000" height="512" loading="lazy"></a>
       <span>Un juego de Samby Games. © 2026.</span>
-      <span class="version">BETA 0.8.6</span>
     </div>
     <div class="col">
       <b>El juego</b>
-      <a href="#blasters">Blasters</a>
-      <a href="#modos">Modos</a>
+      <a href="#partida">La partida</a>
+      <a href="#amigos">Con amigos</a>
       <a href="#beta">Únete a la beta</a>
-      <button class="enlace" type="button" data-trailer>Ver tráiler</button>
     </div>
     <div class="col">
       <b>Legal y contacto</b>
@@ -299,7 +218,11 @@
 
 <dialog class="cine" aria-label="Tráiler de Moshblaster">
   <button class="cerrar" type="button" aria-label="Cerrar">✕</button>
-  <video controls playsinline preload="none" poster="vid/trailer.jpg"><source data-src="vid/trailer.mp4" type="video/mp4"></video>
+  <div class="cine-marco"></div>
+</dialog>
+<dialog class="grande" aria-label="Partida a pantalla completa">
+  <button class="cerrar" type="button" aria-label="Cerrar">✕</button>
+  <div class="grande-marco"></div>
 </dialog>
 <canvas class="confeti" aria-hidden="true"></canvas>
 
